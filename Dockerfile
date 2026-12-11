@@ -1,4 +1,4 @@
-FROM jwilder/nginx-proxy:1.11.8
+FROM jwilder/nginx-proxy:1.11.9
 
 LABEL maintainer "Dschinghis Kahn"
 
